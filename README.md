@@ -2,7 +2,7 @@
 
 **EN.** A mobile-friendly interactive presentation for team **Шустрый хог 2.6**, delivered as a self-contained static website with local media and no third-party dependencies.
 
-**RU.** Вертикальная интерактивная презентация проекта «ОНА» для телефона. Все изображения, видео и звук загружаются с GitHub Pages.
+**RU.** Вертикальная интерактивная презентация проекта «ОНА» для телефона. Проект занял **1-е место** на хакатоне БГУИР (2026). Все изображения, видео и звук загружаются с GitHub Pages.
 
 ## Демо
 
