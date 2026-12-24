@@ -1,9 +1,9 @@
 <div align="center">
   <h1>ONA · ОНА — Mobile Edition</h1>
-  <p><strong>1st-place hackathon project — interactive mobile presentation with offline media</strong><br/>
-  <em>Победитель хакатона БГУИР (1 место) — интерактивная мобильная презентация с офлайн-медиа</em></p>
+  <p><strong>Interactive mobile presentation for the ONA game project — 1st place at the 2026 BGUIR hackathon</strong><br/>
+  <em>Интерактивная мобильная презентация проекта «ОНА» — 1 место на хакатоне БГУИР (2026)</em></p>
   <p>
-    <img src="https://img.shields.io/badge/Award-1st%20Place%20%C2%B7%20BSUIR%20Hackathon-FFD166" alt="1st place at BSUIR hackathon">
+    <img src="https://img.shields.io/badge/Award-1st%20Place%20%C2%B7%20BGUIR%202026-FFD166" alt="1st place at BGUIR hackathon 2026">
     <img src="https://img.shields.io/badge/HTML-CSS-JS-E34F26?logo=html5&logoColor=white" alt="HTML CSS JS">
     <img src="https://img.shields.io/badge/Mobile-First-0EA5E9" alt="Mobile first">
     <img src="https://img.shields.io/badge/Media-Offline-22C55E" alt="Offline media">
@@ -18,9 +18,9 @@
 
 ## Overview · Обзор
 
-The mobile edition of the **ONA** interactive presentation: a vertical phone experience, the original navigation-based presentation and a complete offline media pack. The project took **1st place at the BSUIR hackathon**.
+The mobile edition of the **ONA** interactive presentation, created for the narrative 3D adventure by team **Шустрый хог 2.6** that took **1st place at the 2026 BGUIR hackathon**: a vertical phone experience, the original navigation-based presentation and a complete offline media pack.
 
-Мобильная версия интерактивной презентации **ОНА**: вертикальный формат для телефона, исходная презентация с навигацией и полный офлайн-пакет медиафайлов. Проект занял **1 место на хакатоне БГУИР**.
+Мобильная версия интерактивной презентации проекта **«ОНА»** — сюжетного 3D-приключения команды **«Шустрый хог 2.6»**, занявшего **1 место на хакатоне БГУИР (2026)**: вертикальный формат для телефона, исходная презентация с навигацией и полный офлайн-пакет медиафайлов.
 
 ## Highlights · Что внутри
 
@@ -47,4 +47,5 @@ The mobile edition of the **ONA** interactive presentation: a vertical phone exp
 
 - [Mobile demo · Мобильное демо](https://woneshot.github.io/ona/)
 - [Full presentation · Полная презентация](https://woneshot.github.io/ona/presentation.html)
+- [Main game repository · Репозиторий игры](https://github.com/ivanchik22827/Hakakotch2)
 - [PC edition · ПК-версия](https://github.com/woneshot/ona-pc)
